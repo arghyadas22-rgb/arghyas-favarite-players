@@ -1,9 +1,12 @@
-import React from 'react';
+import React, { use } from 'react';
 
-const Countries = () => {
+const Countries = ({countypromise}) => {
+    const countriesData = use(countypromise);
+    const countries = countriesData.countries
+    console.log(countries);
     return (
         <div>
-            <h1>In The Go</h1>
+            <h1>In The Go....{countries.length}</h1>
         </div>
     );
 };
