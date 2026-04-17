@@ -1,0 +1,9 @@
+.country{
+    border: 2px solid blueviolet;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.head{
+    text-align: center;
+}
